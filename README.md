@@ -8,6 +8,7 @@ Me dedico a construir herramientas que combinan desarrollo web clásico con LLMs
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [visor-universal](https://github.com/carlos-anpr/visor-universal) | Visor y editor universal de documentos 100 % offline con plugins `.uvplugin` instalables en caliente: PDF, Word (.docx/.doc/.rtf), Excel/CSV con tablas dinámicas y dashboard, Markdown (Mermaid/KaTeX/Chart.js), Código/Datos/HTML/SVG, PowerPoint (presentación automática y WYSIWYG) e Imágenes | Rust, Tauri 2, TypeScript, Win32 |
 | [plume](https://github.com/carlos-anpr/plume) | Bloc de notas nativo con vista previa Markdown en vivo: diagramas Mermaid, fórmulas KaTeX, gráficos ECharts y tablas | Rust, Tauri 2, TypeScript, CodeMirror 6 |
 | [destello](https://github.com/carlos-anpr/destello) | Capturador de pantalla para Windows con anotaciones: Ctrl+V en una carpeta crea el PNG, captura menús y ventanas, instalador sin admin | Rust, Win32, Direct2D, Inno Setup |
 | [herdr-gitview](https://github.com/carlos-anpr/herdr-gitview) | Plugin de herdr: grafo de commits estilo Git Graph, diffs, PRs de GitHub, MRs de GitLab y explicaciones con IA | Rust, TUI, GitHub/GitLab API |
